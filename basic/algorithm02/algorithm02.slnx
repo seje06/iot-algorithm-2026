@@ -3,8 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="app01/app01.vcxproj" />
-  <Project Path="app02/app02.vcxproj" />
-  <Project Path="app03/app03.vcxproj" />
-  <Project Path="MovieManagement/MovieManagement.vcxproj" />
+  <Project Path="app01/app01.vcxproj" Id="cb428b56-0c85-4360-b177-3f37b25870cd" />
+  <Project Path="app02/app02.vcxproj" Id="0e3ad5dc-12b0-48fa-a29b-4bb178fa1144" />
+  <Project Path="app03/app03.vcxproj" Id="398d9a91-95b6-4677-9de9-31ce008ea35d" />
+  <Project Path="MovieManagement/MovieManagement.vcxproj" Id="bf58e269-b37b-4973-b29a-95f90cc4c877" />
 </Solution>
