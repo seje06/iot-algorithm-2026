@@ -3,10 +3,10 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="app01/app01.vcxproj" />
-  <Project Path="app02/app02.vcxproj" />
-  <Project Path="app03/app03.vcxproj" />
-  <Project Path="app04/app04.vcxproj" />
-  <Project Path="app05/app05.vcxproj" />
-  <Project Path="app06/app06.vcxproj" />
+  <Project Path="app01/app01.vcxproj" Id="8df6dc21-7383-4b01-a79c-c07e49b31b38" />
+  <Project Path="app02/app02.vcxproj" Id="e1620a31-47b0-4a1f-bc68-9bcd7adf64ab" />
+  <Project Path="app03/app03.vcxproj" Id="6be751e7-08ce-4f6f-8593-6d9cf3666075" />
+  <Project Path="app04/app04.vcxproj" Id="62e9a21e-1392-4576-99cd-7e81ce1da024" />
+  <Project Path="app05/app05.vcxproj" Id="c1c14e01-c291-4f75-b6ad-eb6d73732cfa" />
+  <Project Path="app06/app06.vcxproj" Id="940853cb-817d-4bb9-a2a4-31148ba9ca81" />
 </Solution>
